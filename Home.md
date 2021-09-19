@@ -4,7 +4,7 @@
 This report includes an Introduction to Edge Computing, Edge Computing architecture, Implementing Edge computing and its integration with IoT. This report is also aimed at extending Edge computing for IoT in automotive systems. Short Latency in an an IoT network in automobile systems is important as it deals with a lot of safety elements, so handling latency using Edge computing is also explored in this report.
 
 ### Introduction
-In general IoT systems collect the data from sensors and sends it to centralized server where computation takes place and the results are sent back to the system based on which the system reacts or changes its output. This is the conventional cloud computing. With the increase in networking and IoT devices there is a lot of traffic in the network. This results in network latencies which can prove fatal in time and safety critical IoT systems such as automotive systems where real time data processing is needed to evaluate safety critical elements.
+In general IoT systems collect the data from sensors and sends it to a centralized server where computation takes place and the results are sent back to the system based on which the system reacts or changes its output. This is the conventional cloud computing methodology. With the increase in networking and IoT devices there is a lot of traffic in the network. This results in network latencies which can prove fatal in time and safety critical IoT systems such as automotive systems where real time data processing is needed to evaluate safety critical elements.
 
 Edge Computing can be a solution to this problem. Edge computing aims at performing data computation or storage near the end users also known as the "edge"[1]. It has come up as a new example or pattern to solve IoT needs especially reducing network traffic for time critical events in IoT. Edge computing can "offload" the data computation stress away from the data center which naturally reduces the network latency. 
 
@@ -15,7 +15,7 @@ IoT has three types of communication between its devices[1].
 
 2.  Machine to cloud communication: IoT devices make use of a cloud service provider for computation and storage as the IoT device has limitation in its computational ability.
 
-3.  Machine to Gateway communication: There is an intermediate layer between the device and cloud. This application layer provides security checks or also aids in some data translational algorithms. This layer will be helpful because it does some of the computational task and reduces the power consumption of the IoT devices.
+3.  Machine to Gateway communication: There is an intermediate layer between the device and cloud. This application layer provides security checks or also aids in some data translational algorithms[1]. This layer will be helpful because it does some of the computational task and reduces the power consumption of the IoT devices.
 
 ### Edge Computing Architecture
 
