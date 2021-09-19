@@ -56,7 +56,9 @@ Sasaki et al. in [5]"Vehicle control system coordinated between cloud and mobile
 Edge computing can be used in time based systems to process real time data with short latencies to provide dynamic results. Automotive systems can also benefit from edge computing.
 
 
-References:
+***
+
+### References:
 
 [1] W. Yu et al., "A Survey on the Edge Computing for the Internet of Things," in IEEE Access, vol. 6, pp. 6900-6919, 2018, doi: 10.1109/ACCESS.2017.2778504.
 
